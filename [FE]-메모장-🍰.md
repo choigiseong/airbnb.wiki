@@ -18,4 +18,13 @@
 - useAxios
   - [ ] 로딩처리
   - [ ] 에러처리
+
+### 기타
+- [ ] [chakra](https://chakra-ui.com/docs/form/button) 일부 Atomic단위 컴포넌트에 적용해보기
+- [ ] 타입스크립트 적용
    
+### 공부 및 적용
+- [ ] useCallback
+- [ ] useMemo
+- [ ] React.memo
+- [ ] recoil
