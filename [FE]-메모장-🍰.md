@@ -28,3 +28,7 @@
 - [ ] useMemo
 - [ ] React.memo
 - [ ] recoil
+
+### 공부 및 참고 사이트(정독하기)
+[타입스크립트:벨로퍼트](https://velog.io/@velopert/create-typescript-react-component)
+[타입스크립트:children](https://fettblog.eu/typescript-react/children/)
