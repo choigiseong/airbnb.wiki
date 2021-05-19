@@ -12,3 +12,6 @@
 - 언더 바에서 하이픈으로 변경 _ -> -
 - search 시 price얻는 url  (search?check_in) -> (search/price?check-in) 
 - 예약 취소 url {{url}}/rooms/{{room_id}} -> {{url}}/rooms/{{room_id}}/reservations
+- review와 start 추가
+- additional_cost 추가
+- host를 host로 한번 더 감싸기
