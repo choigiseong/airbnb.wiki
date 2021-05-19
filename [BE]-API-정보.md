@@ -115,11 +115,11 @@ https://coco-airbnb.herokuapp.com
 ```
 
 
-## 3. 선수 아웃,안타 시 API
+## 3. 방 세부사항 API
 
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     방 세부 사항     |     GET | /rooms/:room_id|
+|     방 세부사항     |     GET | /rooms/:room_id|
 
 ### Response 포맷
 
