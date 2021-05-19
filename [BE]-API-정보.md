@@ -72,7 +72,11 @@ https://coco-airbnb.herokuapp.com
             "coordinate": {
                 "latitude": 37.94032,
                 "longitude": 128.78549
-             }
+             },
+            "review" : {
+                "star" : 4.8,
+                "comment" : 127
+            }
         },
                 {
             "id" : 2,
@@ -89,6 +93,10 @@ https://coco-airbnb.herokuapp.com
             "coordinate": {
                 "latitude": 38.19136,
                 "longitude": 128.60255
+            },
+            "review" : {
+                "star" : 4.8,
+                "comment" : 127
             }
 
         },
@@ -107,6 +115,10 @@ https://coco-airbnb.herokuapp.com
             "coordinate": {
                 "latitude": 37.55222,
                 "longitude": 126.97341
+            },
+            "review" : {
+                "star" : 4.8,
+                "comment" : 127
             }
         }
     ]
@@ -127,7 +139,10 @@ https://coco-airbnb.herokuapp.com
 {
     "id" : 1,
     "name" : "살며시귀기울이면#심장소리만큼 하이얀 파도소리가 들려요 #영진#주문진#도깨비촬영지#커피거리",
-    "host" : "Mr.Kim",
+    "host" : {
+        "name" : "Mr.Kim",
+        "image" : "https://a0.muscache.com/im/pictures/user/7822f895-df8a-4b0f-9035-0d3b3afbdc3d.jpg?aki_policy=profile_x_medium"
+    },
     "home_details" : {
         "max_guest" : 3,
         "bed" : 1,
@@ -146,7 +161,17 @@ https://coco-airbnb.herokuapp.com
         "https://a0.muscache.com/im/pictures/d62aed28-5b79-439d-b26d-b065b2f1a25d.jpg?im_w=720",
         "https://a0.muscache.com/im/pictures/787a4846-b5ba-4ab2-be52-82ac556ab984.jpg?im_w=720",
         "https://a0.muscache.com/im/pictures/51d1beb3-95d3-4f83-8aaf-cb59e3ac01d0.jpg?im_w=720"
-    ]
+    ],
+    "review" : {
+        "star" : 4.8,
+        "comment" : 127
+    },
+    "additional_cost" : {
+        "week_sale_percent" : 4,
+        "cleaning_fee" : 20000,
+        "service_fee_percent" : 4,
+        "lodgment_fee_percent" : 4
+    }
 
 
 }
