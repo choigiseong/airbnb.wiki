@@ -9,14 +9,14 @@ https://coco-airbnb.herokuapp.com
 
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     검색 전 금액을 보여주는 부분     |     GET     | /search?check_in=:check_in&check_out=:check_out&city_name=:city_name|
+|     검색 전 금액을 보여주는 부분     |     GET     | /search/price?check-in=:check-in&check-out=:check-out&city-name=:city-name|
 
 쿼리 스트링
 | 이름 | 뜻  | 예시 |
 | :---------: | :---------: | :---: |
-|:check_in| 체크인 날짜| 2021-04-17|
-|:check_out| 체크아웃 날짜| 2021-04-19|
-|:city_name| 도시 이름| 서울 |
+|:check-in| 체크인 날짜| 2021-04-17|
+|:check-out| 체크아웃 날짜| 2021-04-19|
+|:city-name| 도시 이름| 서울 |
 
 
 
@@ -38,18 +38,18 @@ https://coco-airbnb.herokuapp.com
 ## 2 검색  API
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     검색     |     GET     | /search?check_in=:check_id&check_out=:check_out&city_name=:city_name&adult=:adult&child=:child&baby=:baby&price_min=:price_miin&price_max=:price_max |
+|     검색     |     GET     | /search?check-in=:check-in&check-out=:check-out&city-name=:city-name&adult=:adult&child=:child&baby=:baby&price-min=:price-min&price-max=:price-max |
 
 쿼리 스트링
 | 이름 | 뜻  | 예시 |
 | :---------: | :---------: | :---: |
-|:check_in| 체크인 날짜| 2021-04-17|
-|:check_out| 체크아웃 날짜| 2021-04-19|
+|:check-in| 체크인 날짜| 2021-04-17|
+|:check-out| 체크아웃 날짜| 2021-04-19|
 |:adult| 성인 수| 3 |
 |:child| 어린이 수| 2 |
 |:baby| 유아 수| 0 |
-|:price_min| 최저 가격| 200 |
-|:price_max| 최고 가격| 300000|
+|:price-min| 최저 가격| 200 |
+|:price-max| 최고 가격| 300000|
 
 ### Response 포맷
 
@@ -252,7 +252,7 @@ https://coco-airbnb.herokuapp.com
 ## 6. 예약 취소 API
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     예약 취소     |     DELETE | /rooms/:room_id |
+|     예약 취소     |     DELETE | /rooms/:room_id/reservations |
 
 ### Response 포맷
 * 성공시 200 상태코드로 응답이 온다.
