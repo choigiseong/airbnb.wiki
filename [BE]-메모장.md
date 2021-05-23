@@ -17,7 +17,7 @@
 "rooms" : [
     {
         ~~~~,
-        "total_price" = 1905600
+        "total_price" : 1905600
     }
 ]
 ```
