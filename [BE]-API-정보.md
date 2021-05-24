@@ -175,7 +175,7 @@ https://coco-airbnb.herokuapp.com
         "service_fee_percent" : 4,
         "lodgment_fee_percent" : 4
     },
-    "reservation" : [
+    "non_reservation_date" : [
         {
             "check_in" : "2021-04-02",
             "check_out" : "2021-04-05",
