@@ -9,7 +9,7 @@ https://coco-airbnb.herokuapp.com
 
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     검색 전 금액을 보여주는 부분     |     GET     | /search/price?check-in=:check-in&check-out=:check-out&city-name=:city-name|
+|     검색 전 금액을 보여주는 부분     |     GET     | /search/prices?check-in=:check-in&check-out=:check-out&city-name=:city-name|
 
 쿼리 스트링
 | 이름 | 뜻  | 예시 |
@@ -25,7 +25,7 @@ https://coco-airbnb.herokuapp.com
 ```json
 
 {
-    "price" : [
+    "prices" : [
         1000,
         2000,
         30000,
@@ -60,7 +60,7 @@ https://coco-airbnb.herokuapp.com
         {
             "id" : 1,
             "name" : "살며시귀기울이면#심장소리만큼 하이얀 파도소리가 들려요 #영진#주문진#도깨비촬영지#커피거리",
-            "price_for_data" : 96000,
+            "price_per_date" : 96000,
             "home_details" : {
                 "max_guest" : 3,
                 "bed" : 1,
@@ -76,12 +76,13 @@ https://coco-airbnb.herokuapp.com
             "review" : {
                 "star" : 4.8,
                 "comment" : 127
-            }
+            },
+            "total_price" : 1905600
         },
                 {
             "id" : 2,
             "name" : "[블루테라] 오션 #5, 속초더블루마크, 오션뷰, 속초해수욕장 도보 5분",
-            "price_for_data" : 96000,
+            "price_per_date" : 96000,
             "home_details" : {
                 "max_guest" : 3,
                 "bed" : 1,
@@ -97,13 +98,14 @@ https://coco-airbnb.herokuapp.com
             "review" : {
                 "star" : 4.8,
                 "comment" : 127
-            }
+            },
+            "total_price" : 1905600
 
         },
                 {
             "id" : 3,
             "name" : "JJ워커스",
-            "price_for_data" : 96000,
+            "price_per_date" : 96000,
             "home_details" : {
                 "max_guest" : 3,
                 "bed" : 1,
@@ -119,7 +121,8 @@ https://coco-airbnb.herokuapp.com
             "review" : {
                 "star" : 4.8,
                 "comment" : 127
-            }
+            },
+            "total_price" : 1905600
         }
     ]
 }
@@ -149,7 +152,7 @@ https://coco-airbnb.herokuapp.com
         "bathroom" : 3
     },
     "type" : "아파트",
-    "price_for_date" : 96000,
+    "price_per_date" : 96000,
     "description" : "2018년 10월 신규 건물로서 속초 시내에 위치하여 로데오거리, 수산관광시장, 중앙시장,크루즈모항 등 관광지 식당가가 모두 도보로 5분이내로 접근이 가능하고, 속초항 바다부터 설악산까지 조망되는 훌륭한 조망권도 일품입니다. 실내 취사가 가능하며 최신식 최고급 소재의 실내 인테리어까지 갖추고있습니다. 감사합니다.* 다수의 객실보유중입니다.\n 예약달력에서 만실이더라도 문의주시면 다른 객실로 안내해 드리겠습니다.\n^^*** 주차는 지하주차장에 하실 수 있습니다.다만, 주차장이 꽉 찰 경우, 유료 주차장인 로데오주차장이 있습니다.주차비는 지원드릴 수 없다는 점을 참고해주시길 바랍니다.**",
     "city_name" : "서울",
     "wish" : true,
@@ -157,7 +160,7 @@ https://coco-airbnb.herokuapp.com
         "latitude": 37.94032,
         "longitude": 128.78549
     },
-    "image" : [
+    "images" : [
         "https://a0.muscache.com/im/pictures/d62aed28-5b79-439d-b26d-b065b2f1a25d.jpg?im_w=720",
         "https://a0.muscache.com/im/pictures/787a4846-b5ba-4ab2-be52-82ac556ab984.jpg?im_w=720",
         "https://a0.muscache.com/im/pictures/51d1beb3-95d3-4f83-8aaf-cb59e3ac01d0.jpg?im_w=720"
@@ -171,7 +174,17 @@ https://coco-airbnb.herokuapp.com
         "cleaning_fee" : 20000,
         "service_fee_percent" : 4,
         "lodgment_fee_percent" : 4
-    }
+    },
+    "reservation" : [
+        {
+            "check_in" : "2021-04-02",
+            "check_out" : "2021-04-05",
+        },
+        {
+            "check_in" : "2021-04-02",
+            "check_out" : "2021-04-05",
+        }
+    ]
 
 
 }
@@ -183,13 +196,13 @@ https://coco-airbnb.herokuapp.com
 
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|    근처의 인기 여행지     |     GET     | /citys |
+|    근처의 인기 여행지     |     GET     | /cities|
 
 ### Response 포맷
 
 ```json
 {
-    "city" : [
+    "cities" : [
         {
             "name" : "서울",
             "image" : "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
