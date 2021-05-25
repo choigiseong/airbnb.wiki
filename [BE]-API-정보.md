@@ -265,7 +265,7 @@ https://coco-airbnb.herokuapp.com
 ## 6. 예약 취소 API
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     예약 취소     |     DELETE | /rooms/:room_id/reservations |
+|     예약 취소     |     DELETE | /rooms/:room_id/reservations/:reservation_id |
 
 ### Response 포맷
 * 성공시 200 상태코드로 응답이 온다.
