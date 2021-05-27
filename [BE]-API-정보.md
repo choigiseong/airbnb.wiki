@@ -202,36 +202,40 @@ https://coco-airbnb.herokuapp.com
 
 ```json
 {
-    "cities" : [
-        {
-            "name" : "서울",
-            "image" : "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
-        },
-                {
-            "name" : "인천",
-            "image" : "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
-        },
-                {
-            "name" : "대구",
-            "image" : "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
-        },
-                {
-            "name" : "제주",
-            "image" : "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
-        },
-                {
-            "name" : "춘천",
-            "image" : "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
-        },
-                {
-            "name" : "부산",
-            "image" : "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
-        },
-                {
-            "name" : "여수",
-            "image" : "https://a0.muscache.com/im/pictures/f7736f4a-f8b9-4527-b46c-d0d8df856984.jpg?im_q=medq&im_w=240"
-        }
-    ]
+cities: [
+{
+name: "강원",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+},
+{
+name: "경기",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+},
+{
+name: "광주",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+},
+{
+name: "대전",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+},
+{
+name: "부산",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+},
+{
+name: "서울",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+},
+{
+name: "전주",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+},
+{
+name: "제주",
+image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a293f.jpg?im_q=medq&im_w=240"
+}
+]
 }
 ```
 
