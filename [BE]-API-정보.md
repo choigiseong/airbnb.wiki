@@ -4,6 +4,9 @@ https://documenter.getpostman.com/view/15264844/TzRYbj8z
 # heroku
 https://coco-airbnb.herokuapp.com
 
+#aws
+http://13.125.140.183  
+
 # API 설계
 ## 1. 검색 전 금액을 보여주는 부분
 
