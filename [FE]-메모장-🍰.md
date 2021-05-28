@@ -23,14 +23,19 @@
   - [x] 에러처리
 
 
-### 공부 및 적용
+### 공부 및 적용할 것
 - [ ] useCallback
 - [ ] useMemo
 - [ ] React.memo
 - [X] recoil
 - [X] [chakra](https://chakra-ui.com/docs/form/button) 일부 Atomic단위 컴포넌트에 적용해보기 -> [materialUI](https://material-ui.com/)사용
-- [X] 타입스크립트 적용 : 고통받는 중 🤮
+- [X] 타입스크립트  : 고통받는 중 🤮
+- [ ] 타입스크립트 제네릭
 
 ### 공부 및 참고 사이트(정독하기)
+
 [타입스크립트:벨로퍼트](https://velog.io/@velopert/create-typescript-react-component)  
 [타입스크립트:children](https://fettblog.eu/typescript-react/children/)
+
+## PR history
+[1회차: 0527](https://github.com/codesquad-members-2021/airbnb/pull/44)
