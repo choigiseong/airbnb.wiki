@@ -1,3 +1,7 @@
+### FE 기획서 분석
+[마일즈스톤 정리](https://github.com/ChoiGiSung/airbnb/milestones?direction=desc&sort=title&state=open)
+
+
 ### 재사용 컴포넌트
 - 모달창 (하얀배경)  
 - 달력컴포넌트  
