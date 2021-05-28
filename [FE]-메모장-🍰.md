@@ -2,6 +2,8 @@
 [마일즈스톤 정리](https://github.com/ChoiGiSung/airbnb/milestones?direction=desc&sort=title&state=open)
 
 
+***
+
 ### 재사용 컴포넌트
 - 모달창 (하얀배경)  
 - 달력컴포넌트  
@@ -15,6 +17,8 @@
 - 예약하기/ 취소하기  
 ![](https://i.imgur.com/tmyLzwf.png)
 
+***
+
 ### 재사용 커스텀 훅
 - useXbtn
   - [ ] 값이 입력된 후엔 X표시가 생성된다.
@@ -26,6 +30,8 @@
   - [x] 로딩처리
   - [x] 에러처리
 
+***
+
 
 ### 공부 및 적용할 것
 - [ ] useCallback
@@ -36,10 +42,14 @@
 - [X] 타입스크립트  : 고통받는 중 🤮
 - [ ] 타입스크립트 제네릭
 
+***
+
 ### 공부 및 참고 사이트(정독하기)
 
 [타입스크립트:벨로퍼트](https://velog.io/@velopert/create-typescript-react-component)  
 [타입스크립트:children](https://fettblog.eu/typescript-react/children/)
+
+***
 
 ## PR history
 [1회차: 0527](https://github.com/codesquad-members-2021/airbnb/pull/44)
