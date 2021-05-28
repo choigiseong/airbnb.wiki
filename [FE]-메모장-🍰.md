@@ -15,19 +15,21 @@
 - useXbtn
   - [ ] 값이 입력된 후엔 X표시가 생성된다.
   - [ ] X가 클릭되면 값 초기화
+- useModalCtrl
+  - [x] 검색창 클릭 시 모달 토글
+  - [x] 열려있는 모달 외 영역을 누르면 모달이 닫힌다
 - useAxios
-  - [ ] 로딩처리
-  - [ ] 에러처리
+  - [x] 로딩처리
+  - [x] 에러처리
 
-### 기타
-- [ ] [chakra](https://chakra-ui.com/docs/form/button) 일부 Atomic단위 컴포넌트에 적용해보기
-- [ ] 타입스크립트 적용
-   
+
 ### 공부 및 적용
 - [ ] useCallback
 - [ ] useMemo
 - [ ] React.memo
-- [ ] recoil
+- [X] recoil
+- [X] [chakra](https://chakra-ui.com/docs/form/button) 일부 Atomic단위 컴포넌트에 적용해보기 -> [materialUI](https://material-ui.com/)사용
+- [X] 타입스크립트 적용 : 고통받는 중 🤮
 
 ### 공부 및 참고 사이트(정독하기)
 [타입스크립트:벨로퍼트](https://velog.io/@velopert/create-typescript-react-component)  
