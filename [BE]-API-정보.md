@@ -136,6 +136,107 @@ http://13.125.140.183
 ```
 
 
+## 2-2 지도 검색  API
+| 구분 | 요청 메서드 |  URL  |
+| :---------: | :---------: | :---: |
+|     검색     |     GET     | /search?check-in=:check-in&check-out=:check-out&adult=:adult&child=:child&baby=:baby&price-min=:price-min&price-max=:price-max&latitude=:latitude&longitude=:longitude |
+
+쿼리 스트링
+| 이름 | 뜻  | 예시 |
+| :---------: | :---------: | :---: |
+|:check-in| 체크인 날짜| 2021-04-17|
+|:check-out| 체크아웃 날짜| 2021-04-19|
+|:adult| 성인 수| 3 |
+|:child| 어린이 수| 2 |
+|:baby| 유아 수| 0 |
+|:price-min| 최저 가격| 200 |
+|:price-max| 최고 가격| 300000|
+|:latitude| 위도| 37.0|
+|:longitude| 경도| 126.0|
+
+### Response 포맷
+
+```json
+
+{
+    "rooms" : [
+        {
+            "id" : 1,
+            "name" : "살며시귀기울이면#심장소리만큼 하이얀 파도소리가 들려요 #영진#주문진#도깨비촬영지#커피거리",
+            "price_per_date" : 96000,
+            "home_details" : {
+                "max_guest" : 3,
+                "bed" : 1,
+                "bathroom" : 3
+            },
+            "type" : "아파트",
+            "wish" : true,
+            "thumbnail_image" : "https://a0.muscache.com/im/pictures/d9fb7454-fd02-4faf-8712-aa1f84f0f60f.jpg?im_w=720",
+            "coordinate": {
+                "latitude": 37.94032,
+                "longitude": 128.78549
+             },
+            "review" : {
+                "star" : 4.8,
+                "comment" : 127
+            },
+            "total_price" : 1905600,
+            "description": "서울특별시의 집 전체"
+        },
+                {
+            "id" : 2,
+            "name" : "[블루테라] 오션 #5, 속초더블루마크, 오션뷰, 속초해수욕장 도보 5분",
+            "price_per_date" : 96000,
+            "home_details" : {
+                "max_guest" : 3,
+                "bed" : 1,
+                "bathroom" : 3
+            },
+            "type" : "아파트",
+            "wish" : false,
+            "thumbnail_image" : "https://a0.muscache.com/im/pictures/d9fb7454-fd02-4faf-8712-aa1f84f0f60f.jpg?im_w=720",
+            "coordinate": {
+                "latitude": 38.19136,
+                "longitude": 128.60255
+            },
+            "review" : {
+                "star" : 4.8,
+                "comment" : 127
+            },
+            "total_price" : 1905600,
+            "description": "서울특별시의 집 전체"
+
+        },
+                {
+            "id" : 3,
+            "name" : "JJ워커스",
+            "price_per_date" : 96000,
+            "home_details" : {
+                "max_guest" : 3,
+                "bed" : 1,
+                "bathroom" : 3
+            },
+            "type" : "아파트",
+            "wish" : true,
+            "thumbnail_image" : "https://a0.muscache.com/im/pictures/d9fb7454-fd02-4faf-8712-aa1f84f0f60f.jpg?im_w=720",
+            "coordinate": {
+                "latitude": 37.55222,
+                "longitude": 126.97341
+            },
+            "review" : {
+                "star" : 4.8,
+                "comment" : 127
+            },
+            "total_price" : 1905600,
+            "description": "서울특별시의 집 전체"
+        }
+    ]
+}
+
+```
+
+
+
 ## 3. 방 세부사항 API
 
 | 구분 | 요청 메서드 |  URL  |
