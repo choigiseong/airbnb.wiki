@@ -139,7 +139,7 @@ http://13.125.140.183
 ## 2-2 지도 검색  API
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     검색     |     GET     | /search?check-in=:check-in&check-out=:check-out&adult=:adult&child=:child&baby=:baby&price-min=:price-min&price-max=:price-max&latitude=:latitude&longitude=:longitude |
+|     검색     |     GET     | /search/location?check-in=:check-in&check-out=:check-out&adult=:adult&child=:child&baby=:baby&price-min=:price-min&price-max=:price-max&latitude=:latitude&longitude=:longitude |
 
 쿼리 스트링
 | 이름 | 뜻  | 예시 |
