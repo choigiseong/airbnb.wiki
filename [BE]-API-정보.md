@@ -80,7 +80,8 @@ http://13.125.140.183
                 "star" : 4.8,
                 "comment" : 127
             },
-            "total_price" : 1905600
+            "total_price" : 1905600,
+            "description": "서울특별시의 집 전체"
         },
                 {
             "id" : 2,
@@ -102,7 +103,8 @@ http://13.125.140.183
                 "star" : 4.8,
                 "comment" : 127
             },
-            "total_price" : 1905600
+            "total_price" : 1905600,
+            "description": "서울특별시의 집 전체"
 
         },
                 {
@@ -125,7 +127,8 @@ http://13.125.140.183
                 "star" : 4.8,
                 "comment" : 127
             },
-            "total_price" : 1905600
+            "total_price" : 1905600,
+            "description": "서울특별시의 집 전체"
         }
     ]
 }
