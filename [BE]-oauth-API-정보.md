@@ -9,6 +9,7 @@
 |     code 받기    |     새 창 열기| https://github.com/login/oauth/authorize?client_id=4e0168ba02f62f435d04 |
 
 fe : redirect uri = http://localhost:3000/git/auth?code=~~~~~
+
 ios : 
 
 ## 2. jwt 요청 (login)
