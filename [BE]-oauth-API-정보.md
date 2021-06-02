@@ -7,6 +7,7 @@
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
 |     code 받기    |     새 창 열기| https://github.com/login/oauth/authorize?client_id=4e0168ba02f62f435d04 |
+
 redirect uri = http://localhost:3000/git/auth?code=~~~~~
 
 ## 2. jwt 요청 (login)
