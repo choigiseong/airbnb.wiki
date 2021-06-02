@@ -353,6 +353,7 @@ image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a
 | :---------: | :---------: | :---: |
 |     예약     |     POST     | /rooms/:room_id/reservations |
 
+Authorization 헤더에 JWT 추가(Bearer eyJlw1F33huTQLOwOczHynzSg~~)
 
 ### Request 포맷
 ```json
@@ -377,6 +378,9 @@ image_url: "https://a0.muscache.com/im/pictures/71e23854-a3c7-491c-b715-6e86233a
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
 |     예약 취소     |     DELETE | /rooms/:room_id/reservations/:reservation_id |
+
+
+Authorization 헤더에 JWT 추가(Bearer eyJlw1F33huTQLOwOczHynzSg~~)
 
 ### Response 포맷
 * 성공시 200 상태코드로 응답이 온다.
