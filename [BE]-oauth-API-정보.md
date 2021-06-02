@@ -13,7 +13,8 @@ redirect uri = http://localhost:3000/git/auth?code=~~~~~
 ## 2. jwt 요청 (login)
 | 구분 | 요청 메서드 |  URL  |
 | :---------: | :---------: | :---: |
-|     JWT 받기    |     POST | /v1/auth/desktop?code=:code |
+|     FE JWT 받기    |     POST | /v1/auth/desktop?code=:code |
+|     iOS JWT 받기    |     POST | /v1/auth/ios?code=:code |
 
 
 ### Response 포맷
