@@ -21,8 +21,8 @@
 
 ### 재사용 커스텀 훅
 - useXbtn
-  - [ ] 값이 입력된 후엔 X표시가 생성된다.
-  - [ ] X가 클릭되면 값 초기화
+  - [x] 값이 입력된 후엔 X표시가 생성된다.
+  - [x] X가 클릭되면 값 초기화
 - useModalCtrl
   - [x] 검색창 클릭 시 모달 토글
   - [x] 열려있는 모달 외 영역을 누르면 모달이 닫힌다
@@ -34,9 +34,9 @@
 
 
 ### 공부 및 적용할 것
-- [ ] useCallback
-- [ ] useMemo
-- [ ] React.memo
+- [하는 중] useCallback
+- [하는 중] useMemo
+- [하는 중] React.memo
 - [X] recoil
 - [X] [chakra](https://chakra-ui.com/docs/form/button) 일부 Atomic단위 컴포넌트에 적용해보기 -> [materialUI](https://material-ui.com/)사용
 - [X] 타입스크립트  : 고통받는 중 🤮
