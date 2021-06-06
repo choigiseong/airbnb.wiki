@@ -7,6 +7,10 @@
 - [x] 도커를 같이 실행 시키기 (스크립트 작성)
 - [x] git 터미널만 사용
 
+## db 설계
+![image](https://user-images.githubusercontent.com/60220562/120921846-baa16980-c700-11eb-8269-e43689ed7942.png)
+
+
 ## 수정 사항
 - 1. price -> prices
 - 4. city ->cities url로 변경, json도 변경
